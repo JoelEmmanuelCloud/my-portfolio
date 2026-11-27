@@ -40,6 +40,13 @@
   </url>
 
   <url>
+    <loc>https://joelemmanuel.dev/projects/airflow-executor-health-check</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://joelemmanuel.dev/projects/airflow-typescript-sdk</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
