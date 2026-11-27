@@ -74,16 +74,18 @@ export const experience = [
     current: true,
     website: "https://airflow.apache.org/",
     stack: ["Python", "Apache Airflow"],
-    description: "Open source contribution to Apache Airflow through the MLH Open Source Fellowship, proposing per-executor health reporting",
+    description: "Open source contribution to Apache Airflow through the MLH Open Source Fellowship: designed, built, and merged per-executor health reporting",
     highlights: [
       "Designed a per-executor health check feature for Apache Airflow, reusing the existing Jobs table and the scheduler's heartbeat pattern instead of adding a new data model",
       "Worked with Airflow maintainer Dennis Ferruzzi through several rounds of design review, then posted the proposal to the dev@airflow.apache.org mailing list, where maintainer Vincent Beck voiced support",
-      "Scoped the work into two pull requests: scaffolding with no behavior change for existing executors, then a proof of concept for CeleryExecutor"
+      "Scoped the work into two pull requests: scaffolding with no behavior change for existing executors, then a proof of concept for CeleryExecutor",
+      "Landed PR #76410 (scaffolding) into apache/airflow:main after roughly twelve rounds of review from Dennis Ferruzzi, Vincent Beck, and reviewer o-nikolas, with a companion TypeScript/UI PR (#77587) merging the same day"
     ],
     bullets: [
       "Designed a per-executor health check feature for Apache Airflow",
       "Posted the proposal to the dev@airflow.apache.org mailing list and built maintainer support",
-      "Scoped the work into a scaffolding PR and a CeleryExecutor proof of concept"
+      "Scoped the work into a scaffolding PR and a CeleryExecutor proof of concept",
+      "Merged the scaffolding PR into apache/airflow:main after twelve rounds of maintainer review"
     ]
   },
   {
