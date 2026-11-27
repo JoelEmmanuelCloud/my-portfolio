@@ -16,11 +16,35 @@ export const projects = [
     impact: [
       "Proposal posted to dev@airflow.apache.org as a DISCUSS thread after several rounds of design review with Airflow maintainer Dennis Ferruzzi; maintainer Vincent Beck voiced support",
       "PR #76410 (scaffolding) merged into apache/airflow:main after roughly twelve rounds of review from Dennis Ferruzzi, Vincent Beck, and reviewer o-nikolas",
-      "Companion PR #77587 (TypeScript/UI side) merged the same day",
       "Design scoped to keep PR1 a no-behavior-change scaffold, de-risking review for a first-time contribution to a major Apache project"
     ],
     technologies: {
       backend: ["Python", "Apache Airflow scheduler internals", "Jobs table / SQLAlchemy models"]
+    }
+  },
+  {
+    slug: "airflow-typescript-sdk",
+    category: "fullstack",
+    title: "Apache Airflow TypeScript SDK: Trial, Feedback and Fix",
+    role: "Open Source Contributor",
+    featured: false,
+    links: {
+      github: "https://github.com/apache/airflow/pull/77587",
+    },
+    stack: ["TypeScript", "Node.js", "Python", "Apache Airflow"],
+    summary: "Tested the new Apache Airflow TypeScript SDK on a real project, reported what was missing, and fixed a bug in it. The feedback led a maintainer to plan local testing for TypeScript Dags.",
+    context: "Airflow 3.4 lets people write Dags in TypeScript through the @apache-airflow/ts-sdk package, which is still in beta. The maintainers asked for feedback on GitHub issue #76370 and the dev mailing list.",
+    challenge: "Finding what real users would hit, not just reading the docs, and backing every point with an error message someone else can reproduce.",
+    solution: "Built a trial project on Airflow 3.4.0 with ts-sdk 1.0.0: two TypeScript Dags and a Python Dag that calls TypeScript tasks, including task groups, branches, approval tasks and triggering other Dags. Wrote down 21 findings with exact errors, and posted a summary to the issue and the mailing list. Traced one false warning to the object that hands tasks their inputs: JavaScript checks it for a then method when an async function returns it, and the SDK logged that check as a missing input. Fixed it so those checks no longer log, while real inputs with the same names still work.",
+    impact: [
+      "PR #77587 reviewed, approved and merged into apache/airflow:main by maintainer Zhe-You (Jason) Liu the day after it was opened",
+      "Feedback on local testing led to issue #77618, a planned feature to test TypeScript tasks and whole Dags without a running Airflow",
+      "Agreed a split of the #77618 work with another contributor, pending the maintainer's choice of approach",
+      "Trial project and full findings published at github.com/JoelEmmanuelCloud/airflow-ts-sdk-trial"
+    ],
+    technologies: {
+      backend: ["TypeScript", "Node.js", "JavaScript Proxy", "Vitest"],
+      platform: ["Apache Airflow 3.4", "@apache-airflow/ts-sdk 1.0.0", "Python Task SDK"]
     }
   },
   {
