@@ -519,7 +519,7 @@ export const otherEngagements = [
     name: "Compass UOL",
     url: "https://compass.uol/en/about-us/",
     role: "Software Developer",
-    period: "Feb 2023 – Present"
+    period: "Feb 2023 – Dec 2026"
   },
   {
     name: "SLB",
