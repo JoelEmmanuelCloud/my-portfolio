@@ -9,14 +9,14 @@ export const metadata = {
   alternates: { canonical: '/skills' },
   openGraph: {
     title: 'Skills — Joel Emmanuel',
-    description: 'Expert in React, NestJS, Lisk Blockchain, Ethereum, AWS, TypeScript, Spring Boot, LangChain, and RAG systems. AWS Certified Cloud and AI Practitioner.',
+    description: 'Expert in React, NestJS, Lisk Blockchain, Ethereum, AWS, TypeScript, Spring Boot, LangChain, and RAG systems. AWS Certified AI Practitioner.',
     url: 'https://joelemmanuel.dev/skills',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Joel Emmanuel Skills' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Skills — Joel Emmanuel',
-    description: 'Expert in React, NestJS, Blockchain, AWS, TypeScript, Spring Boot, and AI/ML. AWS Certified Cloud and AI Practitioner.',
+    description: 'Expert in React, NestJS, Blockchain, AWS, TypeScript, Spring Boot, and AI/ML. AWS Certified AI Practitioner.',
     creator: '@joelCloud899799',
   },
 }

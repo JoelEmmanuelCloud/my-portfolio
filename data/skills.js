@@ -92,7 +92,7 @@ export const highlights = [
   },
   {
     title: "AWS Certified",
-    description: "Cloud Practitioner & AI Practitioner certified",
+    description: "AI Practitioner certified",
     icon: ""
   },
   {

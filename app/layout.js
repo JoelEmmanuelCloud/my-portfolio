@@ -120,11 +120,6 @@ export default function RootLayout({ children }) {
               "hasCredential": [
                 {
                   "@type": "EducationalOccupationalCredential",
-                  "name": "AWS Certified Cloud Practitioner",
-                  "credentialCategory": "certification"
-                },
-                {
-                  "@type": "EducationalOccupationalCredential",
                   "name": "AWS Certified AI Practitioner",
                   "credentialCategory": "certification"
                 }

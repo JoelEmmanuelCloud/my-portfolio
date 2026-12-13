@@ -156,7 +156,7 @@ export default function Home() {
               platform serving thousands of daily riders at Freedom.
             </p>
             <p className="mb-6 text-sm leading-relaxed text-cream/70 sm:text-base">
-              AWS Certified in Cloud Practitioner and AI Practitioner. Specializing in Blockchain, React,
+              AWS Certified AI Practitioner. Specializing in Blockchain, React,
               NestJS, AWS, and applied AI/ML.
             </p>
             <SlideButton href="/experience" variant="gold">
