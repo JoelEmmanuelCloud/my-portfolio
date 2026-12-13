@@ -3,23 +3,22 @@ export const experience = [
   {
     company: "Learnway",
     role: "Fullstack Developer",
-    period: "Dec 2024 – Present",
+    period: "Dec 2025 – Apr 2026",
     location: "Remote",
-    current: true,
     website: "https://learnway.xyz",
     stack: ["NestJS", "TypeScript", "Lisk Blockchain", "PostgreSQL", "Redis", "Smart Contracts"],
     description: "Full-stack development for blockchain-based educational platform on Lisk",
     highlights: [
-      "Building full-stack platform for blockchain education app gamifying learning through point-based rewards and tokens",
-      "Designing scalable NestJS APIs for user progress tracking, achievement systems, and Lisk blockchain reward distribution",
-      "Integrating Lisk smart contracts for token rewards with secure wallet connections and transaction monitoring",
-      "Building gamification systems with leaderboards, badges, and point-to-token conversion using PostgreSQL and Redis"
+      "Built full-stack platform for blockchain education app gamifying learning through point-based rewards and tokens",
+      "Designed scalable NestJS APIs for user progress tracking, achievement systems, and Lisk blockchain reward distribution",
+      "Integrated Lisk smart contracts for token rewards with secure wallet connections and transaction monitoring",
+      "Built gamification systems with leaderboards, badges, and point-to-token conversion using PostgreSQL and Redis"
     ],
     bullets: [
-      "Building full-stack platform for Learnway blockchain education app on Lisk blockchain",
-      "Implementing scalable NestJS APIs for progress tracking and reward distribution",
-      "Integrating Lisk smart contracts for token-based educational rewards",
-      "Building gamification features including leaderboards and achievement systems"
+      "Built full-stack platform for Learnway blockchain education app on Lisk blockchain",
+      "Implemented scalable NestJS APIs for progress tracking and reward distribution",
+      "Integrated Lisk smart contracts for token-based educational rewards",
+      "Built gamification features including leaderboards and achievement systems"
     ]
   },
   {
