@@ -112,7 +112,7 @@ export const experience = [
   {
     company: "Compass UOL",
     role: "Full Stack and AI/ML Developer",
-    period: "Feb 2023 – Dec 2026",
+    period: "Feb 2024 – Jul 2026",
     location: "Brazil (Remote)",
     website: "https://compass.uol/en/about-us/",
     stack: ["React", "Next.js", "Java", "Spring Boot", "Node.js", "NestJS", "TypeScript", "AWS"],
