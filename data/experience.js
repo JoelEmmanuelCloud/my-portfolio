@@ -72,7 +72,7 @@ export const experience = [
     location: "Remote",
     website: "https://airflow.apache.org/",
     stack: ["Python", "TypeScript", "Apache Airflow"],
-    description: "Open source contributions to Apache Airflow through the MLH Open Source Fellowship: designed, built, and merged per-executor health reporting, then tested and fixed the new TypeScript SDK",
+    description: "Open source contributions to Apache Airflow through the MLH Open Source Fellowship: designed, built, and merged per-executor health reporting, tested and fixed the new TypeScript SDK, and fixed problems found in real use",
     highlights: [
       "Designed a per-executor health check feature for Apache Airflow, reusing the existing Jobs table and the scheduler's heartbeat pattern instead of adding a new data model",
       "Worked with Airflow maintainer Dennis Ferruzzi through several rounds of design review, then posted the proposal to the dev@airflow.apache.org mailing list, where maintainer Vincent Beck voiced support",
@@ -80,14 +80,17 @@ export const experience = [
       "Landed PR #76410 (scaffolding) into apache/airflow:main after roughly twelve rounds of review from Dennis Ferruzzi, Vincent Beck, and reviewer o-nikolas",
       "Tested the TypeScript SDK 1.0.0 on Airflow 3.4.0 with a trial project of TypeScript and Python Dags, and wrote up 21 findings with the exact errors",
       "Shared the findings on GitHub issue #76370 and the dev mailing list; maintainer Zhe-You (Jason) Liu opened issue #77618 from them to add local testing for TypeScript Dags",
-      "Fixed a false warning on approval and human-in-the-loop tasks in TypeScript SDK PR #77587, reworked it after review, and had it merged the next day"
+      "Fixed a false warning on approval and human-in-the-loop tasks in TypeScript SDK PR #77587, reworked it after review, and had it merged the next day",
+      "Fixed a Dag processor that crashed over and over after the machine woke from sleep, by renewing its login token by clock time (PR #78977, merged by Ephraim Anierobi)",
+      "Made the Security pages follow the theme the user picks, including the system setting, after a user asked about it on Slack (PR #78983, merged by Vincent Beck)"
     ],
     bullets: [
       "Designed a per-executor health check feature for Apache Airflow",
       "Posted the proposal to the dev@airflow.apache.org mailing list and built maintainer support",
       "Scoped the work into a scaffolding PR and a CeleryExecutor proof of concept",
       "Merged the scaffolding PR into apache/airflow:main after twelve rounds of maintainer review",
-      "Merged a TypeScript SDK fix (#77587), and gave feedback that led to a planned local testing feature (#77618)"
+      "Merged a TypeScript SDK fix (#77587), and gave feedback that led to a planned local testing feature (#77618)",
+      "Merged fixes for a Dag processor crash after sleep (#78977) and the Security pages theme (#78983)"
     ]
   },
   {
