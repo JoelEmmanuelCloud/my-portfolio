@@ -48,6 +48,31 @@ export const projects = [
     }
   },
   {
+    slug: "airflow-real-use-fixes",
+    category: "fullstack",
+    title: "Apache Airflow: Fixes for Problems Found in Real Use",
+    role: "Open Source Contributor",
+    featured: false,
+    links: {
+      github: "https://github.com/apache/airflow/pull/78977",
+    },
+    stack: ["Python", "JavaScript", "Apache Airflow"],
+    summary: "Two fixes merged into Apache Airflow, each for a problem a real user could hit: a Dag processor that kept crashing after the machine woke from sleep, and Security pages that ignored the theme the user picked.",
+    context: "Both problems came from using Airflow, not from reading the code. The first showed up on a Mac while testing another pull request with the Dag processor running on its own. The second was a question a user asked in the #user-troubleshooting channel on the Airflow Slack.",
+    challenge: "Making each fix small enough to review quickly, and proving it works with tests and real runs that a reviewer can repeat.",
+    solution: "PR #78977: the command that renews the Dag processor's login token waited with a timer that stops while the machine sleeps, but the token expires by the clock. One sleep gave 47 crashes before the token was renewed. The command now works out the clock time to renew at and checks it every 5 seconds, so a new token arrives within about 5 seconds of waking. A new test fakes a one hour sleep with a fake clock. PR #78983: the Users, Roles and other Security pages took the theme only once, when the page loaded, and stayed light on a dark system. A small script now sets the theme before the styles load and applies it again when the user changes it or the system changes.",
+    impact: [
+      "PR #78977 reviewed, approved and merged into apache/airflow:main by maintainer Ephraim Anierobi on 14 Dec 2026, the day it was opened",
+      "PR #78983 reviewed, approved and merged into apache/airflow:main by maintainer Vincent Beck on 14 Dec 2026, the day it was opened",
+      "Ran the token fix for 70 minutes with the token renewed every 5 minutes and no login errors",
+      "Tested the theme fix in Chrome on macOS for each theme choice, with before and after screenshots in the pull request"
+    ],
+    technologies: {
+      backend: ["Python", "Airflow CLI", "Execution API tokens", "pytest"],
+      frontend: ["JavaScript", "Flask AppBuilder templates", "CSS color schemes"]
+    }
+  },
+  {
     slug: "aegis-protocol",
     category: "blockchain",
     title: "Aegis Protocol – AI Agent Accountability Layer",
