@@ -82,7 +82,8 @@ export const experience = [
       "Shared the findings on GitHub issue #76370 and the dev mailing list; maintainer Zhe-You (Jason) Liu opened issue #77618 from them to add local testing for TypeScript Dags",
       "Fixed a false warning on approval and human-in-the-loop tasks in TypeScript SDK PR #77587, reworked it after review, and had it merged the next day",
       "Fixed a Dag processor that crashed over and over after the machine woke from sleep, by renewing its login token by clock time (PR #78977, merged by Ephraim Anierobi)",
-      "Made the Security pages follow the theme the user picks, including the system setting, after a user asked about it on Slack (PR #78983, merged by Vincent Beck)"
+      "Made the Security pages follow the theme the user picks, including the system setting, after a user asked about it on Slack (PR #78983, merged by Vincent Beck)",
+      "Filed issue #79038 and fixed it so the Python client can test a complete connection by sending fields set to None as null (PR #79039, merged by Jarek Potiuk)"
     ],
     bullets: [
       "Designed a per-executor health check feature for Apache Airflow",
@@ -90,7 +91,7 @@ export const experience = [
       "Scoped the work into a scaffolding PR and a CeleryExecutor proof of concept",
       "Merged the scaffolding PR into apache/airflow:main after twelve rounds of maintainer review",
       "Merged a TypeScript SDK fix (#77587), and gave feedback that led to a planned local testing feature (#77618)",
-      "Merged fixes for a Dag processor crash after sleep (#78977) and the Security pages theme (#78983)"
+      "Merged fixes for a Dag processor crash after sleep (#78977), the Security pages theme (#78983) and the Python client connection test (#79039)"
     ]
   },
   {
